@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="下载 TransFlow Worker Windows 测试版，安装材料预处理与翻译服务。">
+  <meta name="color-scheme" content="light">
+  <title>TransFlow Worker 测试版下载</title>
+  <style>
+    :root{color-scheme:light;--ink:#142a2b;--muted:#4d6361;--accent:#076357;--line:#d3dfdb;--paper:#f3f7f5}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "Microsoft YaHei UI","PingFang SC",system-ui,sans-serif}
+    a{color:var(--accent);text-underline-offset:.23em}
+    a:focus-visible,summary:focus-visible{outline:3px solid #e7b759;outline-offset:4px}
+    .frame{width:min(1080px,calc(100% - 56px));margin-inline:auto}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:25px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:700}
+    .mark{display:grid;place-items:center;width:33px;height:33px;border-radius:8px;background:#123f3b;color:white;font:700 12px/1 system-ui,sans-serif;letter-spacing:.06em}
+    .release{font-size:.88rem;font-weight:600}
+    .hero{display:grid;grid-template-columns:1.45fr 1fr;gap:clamp(28px,5vw,72px);align-items:center;padding:clamp(28px,5.5vw,64px);border-radius:26px;background:linear-gradient(125deg,#102f30,#15534b);color:#fff}
+    h1,h2,p{margin:0}
+    .version{color:#bde5d9;font:600 .83rem/1.5 system-ui,sans-serif;letter-spacing:.05em}
+    h1{margin:14px 0 16px;font:730 clamp(2.15rem,4.7vw,4.1rem)/1.07 system-ui,"Microsoft YaHei UI",sans-serif;letter-spacing:-.055em}
+    h1 span{display:block;margin-top:8px;color:#d1f4e9;font-size:.71em;letter-spacing:0}
+    .hero p{color:#e3f0ec;max-width:29em}
+    .download{display:inline-flex;align-items:center;gap:14px;min-height:51px;margin-top:28px;padding:11px 18px;border-radius:10px;background:#e1faf0;color:#123b34;text-decoration:none;font-weight:750}
+    .download:hover{background:#fff}
+    .download span{font-size:1.28rem;line-height:1}
+    .support{display:block;margin-top:11px;color:#d0e8e1;font-size:.82rem}
+    .services{padding:20px 21px;border:1px solid #8ed1c24d;border-radius:16px;background:#092c2c55}
+    .services h2{margin:0 0 8px;color:#d7f2eb;font-size:.94rem}
+    .service{display:flex;align-items:center;justify-content:space-between;gap:13px;padding:13px 0}
+    .service+.service{border-top:1px solid #a4d9cc3c}
+    .service code{color:#c2efdf;font-size:.88rem;white-space:nowrap}
+    .instructions{margin-top:34px}
+    .instructions h2{font-size:1.4rem;letter-spacing:-.025em}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:15px 0 23px;padding:0;list-style:none}
+    .steps li{padding:16px 19px;border:1px solid var(--line);border-radius:12px;background:#fff}
+    .steps b{display:block;margin-bottom:6px}
+    .steps p,.trust p,footer{color:var(--muted);font-size:.9rem}
+    .trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:15px 0}
+    summary{width:fit-content;cursor:pointer;font-weight:700}
+    .trust p{margin-top:10px}
+    .hash{display:block;overflow-wrap:anywhere;user-select:all;font-size:.84rem;font-weight:600}
+    footer{display:flex;flex-wrap:wrap;gap:16px 28px;padding-block:24px 34px}
+    @media(max-width:760px){.frame{width:min(100% - 32px,1080px)}.hero{grid-template-columns:1fr;border-radius:19px;gap:25px}.steps{grid-template-columns:1fr;gap:9px}.service:first-of-type{padding-top:9px}}
+    @media(max-width:380px){.brand{font-size:.82rem}.mark{width:29px;height:29px}.release{font-size:.77rem}.hero{padding:24px 19px}.services{padding-inline:14px}}
+  </style>
+</head>
+<body>
+  <header class="frame">
+    <div class="brand"><span class="mark" aria-hidden="true">TF</span>TransFlow Worker</div>
+    <a class="release" href="https://github.com/sunshine-lang/transflow-worker-releases/releases/tag/worker-beta-v1.0.0-rc.4">GitHub 发布记录</a>
+  </header>
+  <main class="frame">
+    <section class="hero" aria-labelledby="title">
+      <div>
+        <div class="version">WINDOWS 测试频道　1.0.0-rc.4</div>
+        <h1 id="title">TransFlow Worker<span>Windows 测试版</span></h1>
+        <p>一次安装材料预处理和翻译服务。用管理器完成模型授权、查看就绪状态和检查 Worker 更新。</p>
+        <a class="download" href="https://github.com/sunshine-lang/transflow-worker-releases/releases/download/worker-beta-v1.0.0-rc.4/TransFlowWorker-Beta-Setup-x64.exe">下载 Windows 安装包 <span aria-hidden="true">↓</span></a>
+        <small class="support">Windows 10 1809+ / Windows 11 · x64 · 286 MB</small>
+      </div>
+      <section class="services" aria-labelledby="included">
+        <h2 id="included">随安装包部署</h2>
+        <div class="service"><strong>材料预处理</strong><code>8787</code></div>
+        <div class="service"><strong>翻译与对话</strong><code>8788</code></div>
+        <p class="support">服务默认只允许本机连接。</p>
+      </section>
+    </section>
+
+    <section class="instructions" aria-labelledby="install">
+      <h2 id="install">安装与更新</h2>
+      <ol class="steps">
+        <li><b>安装 EXE</b><p>在空闲的 Windows 电脑上运行安装包。安装需要管理员权限和至少 4 GB 可用空间。</p></li>
+        <li><b>授权并启动</b><p>打开管理器，登录 ChatGPT 或填入 API Key，再点「保存并启动」。等两个服务均已就绪。</p></li>
+        <li><b>检查新版本</b><p>进入「管理 → Worker 更新」。发现新版时可安排更新，程序会等两个服务空闲再切换。</p></li>
+      </ol>
+      <details class="trust" open>
+        <summary>安装文件校验</summary>
+        <p>这次测试 EXE 尚未做 Windows 代码签名，启动时可能显示未知发布者。</p>
+        <p>EXE 的 SHA-256</p>
+        <code class="hash">fe93aed6145dde7e995566c5f88d1c2e353d45b6877c564352426193b55640b6</code>
+        <p>可在 PowerShell 运行 <code>Get-FileHash .\TransFlowWorker-Beta-Setup-x64.exe</code> 核对，或查看 <a href="https://github.com/sunshine-lang/transflow-worker-releases/releases/download/worker-beta-v1.0.0-rc.4/SHA256SUMS.txt">完整校验文件</a>。</p>
+      </details>
+    </section>
+  </main>
+  <footer class="frame">
+    <a href="https://github.com/sunshine-lang/transflow-worker-releases/releases/tag/worker-beta-v1.0.0-rc.4">版本说明</a>
+    <a href="https://github.com/sunshine-lang/transflow-worker-releases/releases/download/worker-beta-v1.0.0-rc.4/pandoc-3.9-source.tar.gz">Pandoc 3.9 源码</a>
+  </footer>
+</body>
+</html>
