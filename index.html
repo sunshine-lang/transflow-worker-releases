@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="下载 TransFlow Worker Windows 正式版。一个安装包部署材料预处理和翻译服务。">
+  <meta name="description" content="下载 TransFlow Worker Windows 正式版。用一个 API 地址和一个 Token 接入材料预处理、翻译和对话。">
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#f5f9fc">
   <title>TransFlow Worker | Windows 正式版</title>
@@ -283,7 +283,7 @@
       <div>
         <p class="version"><span>Windows 正式版</span><b>1.0.10</b></p>
         <h1 id="title">TransFlow <span>Worker</span></h1>
-        <p class="lede">在一台 Windows 电脑上运行材料预处理和翻译服务。从总览查看实时通道，或在「接入与验证 → 连接信息」自定义 8788 Token。</p>
+        <p class="lede">在 Windows 上运行材料预处理、翻译和对话服务。打开「连接信息」，将一个 API 地址和一个 Token 填入 TransFlow 即可接入。</p>
         <a class="download" href="https://github.com/sunshine-lang/transflow-worker-releases/releases/download/worker-v1.0.10/TransFlowWorker-Setup-x64.exe"><span class="download-icon" aria-hidden="true"></span>下载 Windows 安装包</a>
         <p class="requirements">Windows 10 1809+ 或 Windows 11 <span class="requirements-data">（x64，86 MB）</span></p>
         <p class="signing">此正式版 EXE 未做 Windows Authenticode 签名，启动时可能显示未知发布者。</p>
@@ -302,7 +302,7 @@
             <div class="service-node"><dt>翻译与对话</dt><dd>8788</dd></div>
           </dl>
         </div>
-        <p class="map-note">两个服务默认仅允许本机连接。</p>
+        <p class="map-note">默认仅允许本机连接。TransFlow 只需连接 8788，材料预处理由 Worker 自动转交。</p>
       </figure>
     </section>
 
@@ -310,8 +310,8 @@
       <h2 id="install-title">安装指南</h2>
       <ol class="steps" role="list">
         <li><h3>运行安装包</h3><p>首装会复用兼容的 Codex 0.177.4，缺少时下载约 202 MB。仅 1.0.9 和 1.0.8 支持在管理器中直接更新或运行新版 EXE 原地升级。更早版本需先安装中间正式版。</p></li>
-        <li><h3>授权并启动</h3><p>在「设置 → 账号与模型」授权并验证模型。在「接入与验证」中运行连通测试，再接入 TransFlow。</p></li>
-        <li><h3>检查新版本</h3><p>点击红色 NEW 标记，或从「设置 → 更新与诊断」检查 Worker 更新。更早版本请先安装支持当前版本的中间正式版。</p></li>
+        <li><h3>授权并启动</h3><p>在「设置 → 账号与模型」完成授权并验证模型。启动后，从「连接信息」复制 API 地址和 Token。已接入 8788 的用户可沿用原配置。</p></li>
+        <li><h3>检查新版本</h3><p>在「设置 → 更新与诊断」点击「检查 Worker 更新」，有新版时选择「空闲后更新」。Worker 会等当前任务结束后再切换。</p></li>
       </ol>
     </section>
 
