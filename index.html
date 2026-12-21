@@ -205,6 +205,7 @@
     .steps h3 { margin-top: 1px; margin-bottom: 6px; font-size: 1rem; }
     .steps p, .check p { color: var(--muted); font-size: .88rem; }
 
+    .queue-note { margin: 0 0 26px; border-left: 3px solid var(--blue); padding: 10px 16px; background: var(--board); font-size: .9rem; }
     .check {
       display: grid;
       grid-template-columns: minmax(0, .84fr) minmax(0, 1.16fr);
@@ -274,17 +275,17 @@
     <div class="brand"><span class="brand-mark" aria-hidden="true"></span>TransFlow</div>
     <nav aria-label="下载页导航">
       <a href="#install">安装指南</a>
-      <a href="https://github.com/sunshine-lang/transflow-worker-releases/releases/tag/worker-v1.0.12">GitHub 发布记录</a>
+      <a href="https://github.com/sunshine-lang/transflow-worker-releases/releases/tag/worker-v1.0.13">GitHub 发布记录</a>
     </nav>
   </header>
 
   <main class="frame">
     <section class="hero" aria-labelledby="title">
       <div>
-        <p class="version"><span>Windows 正式版</span><b>1.0.12</b></p>
+        <p class="version"><span>Windows 正式版</span><b>1.0.13</b></p>
         <h1 id="title">TransFlow <span>Worker</span></h1>
         <p class="lede">在 Windows 上运行材料预处理、翻译和对话服务。打开「连接信息」，将一个 API 地址和一个 Token 填入 TransFlow 即可接入。</p>
-        <a class="download" href="https://github.com/sunshine-lang/transflow-worker-releases/releases/download/worker-v1.0.12/TransFlowWorker-Setup-x64.exe"><span class="download-icon" aria-hidden="true"></span>下载 Windows 安装包</a>
+        <a class="download" href="https://github.com/sunshine-lang/transflow-worker-releases/releases/download/worker-v1.0.13/TransFlowWorker-Setup-x64.exe"><span class="download-icon" aria-hidden="true"></span>下载 Windows 安装包</a>
         <p class="requirements">Windows 10 1809+ 或 Windows 11 <span class="requirements-data">（x64，86 MB）</span></p>
         <p class="signing">此正式版 EXE 未做 Windows Authenticode 签名，启动时可能显示未知发布者。</p>
       </div>
@@ -309,30 +310,32 @@
     <section class="guide" id="install" aria-labelledby="install-title">
       <h2 id="install-title">安装指南</h2>
       <ol class="steps" role="list">
-        <li><h3>运行安装包</h3><p>首装会复用兼容的 Codex 0.177.4，缺少时下载约 202 MB。仅 1.0.11 和 1.0.10 支持在管理器中直接更新或运行新版 EXE 原地升级。更早版本需先安装中间正式版。</p></li>
-        <li><h3>授权并启动</h3><p>在「设置 → 账号与模型」完成授权并验证模型。启动后，从「连接信息」复制 API 地址和 Token。已接入 8788 的用户可沿用原配置。</p></li>
-        <li><h3>检查新版本</h3><p>在「设置 → 更新与诊断」点击「检查 Worker 更新」，有新版时选择「立即更新」。旧版按钮显示「空闲后更新」。Worker 会等当前任务结束后再切换。</p></li>
+        <li><h3>运行安装包</h3><p>首装会复用兼容的 Codex 0.177.4，缺少时下载约 202 MB。支持清单内的旧版直接升级，本次覆盖测试 1.0.12 和 1.0.11。</p></li>
+        <li><h3>授权并启动</h3><p>按引导登录账号、启动服务，再将「连接信息」中的 API 地址和 Token 填入 TransFlow。已有用户可沿用原配置。</p></li>
+        <li><h3>检查新版本</h3><p>在「设置 → 更新与诊断」检查更新，选择「立即更新」或旧版的「空闲后更新」。有任务时会等待空闲。</p></li>
       </ol>
     </section>
+
+    <aside class="queue-note"><strong>旧版提示“前单已暂停，等待手动恢复”？</strong> 等其他任务完成后，用完整安装包覆盖升级。在排队单详情里核对稿件，确认 TransFlow 仍在等待后，选择「跳过已取消前单，继续本单」。如果已换稿，可选择「放弃这张排队单」。</aside>
 
     <section class="check" id="verify" aria-labelledby="verify-title">
       <div>
         <h2 id="verify-title">校验安装文件</h2>
-        <a class="check-link" href="https://github.com/sunshine-lang/transflow-worker-releases/releases/download/worker-v1.0.12/SHA256SUMS.txt">下载完整校验文件</a>
+        <a class="check-link" href="https://github.com/sunshine-lang/transflow-worker-releases/releases/download/worker-v1.0.13/SHA256SUMS.txt">下载完整校验文件</a>
       </div>
       <div class="fingerprint">
         <div class="fingerprint-top">
           <h3>EXE 的 SHA-256</h3>
           <button class="copy" id="copy-hash" type="button" hidden>复制 SHA-256</button>
         </div>
-        <code id="sha256">ba215d48807cfaa2f103d92bf0398229a22c0bc2304641e0d1408104f9146875</code>
+        <code id="sha256">b7ebf1fa2ed256847896f515441c8f90f51b76a890624cb220ba4bcbbd383eee</code>
         <p class="verify-command">在下载目录打开 PowerShell，运行 <code>Get-FileHash .\TransFlowWorker-Setup-x64.exe</code> 核对。</p>
         <p id="copy-status" role="status"></p>
       </div>
     </section>
   </main>
 
-  <footer class="frame"><a href="https://github.com/sunshine-lang/transflow-worker-releases/releases/download/worker-v1.0.12/pandoc-3.9-source.tar.gz">Pandoc 3.9 源码</a></footer>
+  <footer class="frame"><a href="https://github.com/sunshine-lang/transflow-worker-releases/releases/download/worker-v1.0.13/pandoc-3.9-source.tar.gz">Pandoc 3.9 源码</a></footer>
   <script>
     const copy = document.querySelector('#copy-hash');
     const status = document.querySelector('#copy-status');
