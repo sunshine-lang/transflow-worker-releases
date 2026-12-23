@@ -1,3 +1,3 @@
 # TransFlow Worker releases
 
-Public release assets for the TransFlow Worker 18888 test channel.
+Public Windows releases and updates for TransFlow Worker. [Download the latest stable version](https://sunshine-lang.github.io/transflow-worker-releases/).
