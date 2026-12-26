@@ -275,17 +275,17 @@
     <div class="brand"><span class="brand-mark" aria-hidden="true"></span>TransFlow</div>
     <nav aria-label="下载页导航">
       <a href="#install">安装指南</a>
-      <a href="https://github.com/sunshine-lang/transflow-worker-releases/releases/tag/worker-v1.0.18">GitHub 发布记录</a>
+      <a href="https://github.com/sunshine-lang/transflow-worker-releases/releases/tag/worker-v1.0.19">GitHub 发布记录</a>
     </nav>
   </header>
 
   <main class="frame">
     <section class="hero" aria-labelledby="title">
       <div>
-        <p class="version"><span>Windows 正式版</span><b>1.0.18</b></p>
+        <p class="version"><span>Windows 正式版</span><b>1.0.19</b></p>
         <h1 id="title">TransFlow <span>Worker</span></h1>
         <p class="lede">在 Windows 上运行材料预处理、翻译和对话服务。打开「连接信息」，将一个 API 地址和一个 Token 填入 TransFlow 即可接入。</p>
-        <a class="download" href="https://github.com/sunshine-lang/transflow-worker-releases/releases/download/worker-v1.0.18/TransFlowWorker-Setup-x64.exe"><span class="download-icon" aria-hidden="true"></span>下载 Windows 安装包</a>
+        <a class="download" href="https://github.com/sunshine-lang/transflow-worker-releases/releases/download/worker-v1.0.19/TransFlowWorker-Setup-x64.exe"><span class="download-icon" aria-hidden="true"></span>下载 Windows 安装包</a>
         <p class="requirements">Windows 10 1809+ 或 Windows 11 <span class="requirements-data">（x64，86 MB）</span></p>
         <p class="signing">此正式版 EXE 未做 Windows Authenticode 签名，启动时可能显示未知发布者。</p>
       </div>
@@ -310,7 +310,7 @@
     <section class="guide" id="install" aria-labelledby="install-title">
       <h2 id="install-title">安装指南</h2>
       <ol class="steps" role="list">
-        <li><h3>运行安装包</h3><p>首装会优先复用兼容的本机 Codex，缺少时联网下载。升级前请先等任务结束。本版未执行回归测试或版本兼容性测试。</p></li>
+        <li><h3>运行安装包</h3><p>首装会复用兼容的 Codex 0.177.4，缺少时下载约 202 MB。升级前请等待当前任务结束。已用 1.0.18 和 1.0.17 的更新程序验证清单签名与更新包。</p></li>
         <li><h3>授权并启动</h3><p>按引导登录账号、启动服务，再将「连接信息」中的 API 地址和 Token 填入 TransFlow。已有用户可沿用原配置。</p></li>
         <li><h3>检查新版本</h3><p>在「设置 → 更新与诊断」检查更新，选择「立即更新」或旧版的「空闲后更新」。有任务时会等待空闲。</p></li>
       </ol>
@@ -321,21 +321,21 @@
     <section class="check" id="verify" aria-labelledby="verify-title">
       <div>
         <h2 id="verify-title">校验安装文件</h2>
-        <a class="check-link" href="https://github.com/sunshine-lang/transflow-worker-releases/releases/download/worker-v1.0.18/SHA256SUMS.txt">下载完整校验文件</a>
+        <a class="check-link" href="https://github.com/sunshine-lang/transflow-worker-releases/releases/download/worker-v1.0.19/SHA256SUMS.txt">下载完整校验文件</a>
       </div>
       <div class="fingerprint">
         <div class="fingerprint-top">
           <h3>EXE 的 SHA-256</h3>
           <button class="copy" id="copy-hash" type="button" hidden>复制 SHA-256</button>
         </div>
-        <code id="sha256">e85dd1a85e72e051cc6aa205568ee25d642478e6c1759768e345c211f3614c8b</code>
+        <code id="sha256">8619585c234dab2b8420f4d0497eed4794a5f406a43b5f41a819723d6070310f</code>
         <p class="verify-command">在下载目录打开 PowerShell，运行 <code>Get-FileHash .\TransFlowWorker-Setup-x64.exe</code> 核对。</p>
         <p id="copy-status" role="status"></p>
       </div>
     </section>
   </main>
 
-  <footer class="frame"><a href="https://github.com/sunshine-lang/transflow-worker-releases/releases/download/worker-v1.0.18/pandoc-3.9-source.tar.gz">Pandoc 3.9 源码</a></footer>
+  <footer class="frame"><a href="https://github.com/sunshine-lang/transflow-worker-releases/releases/download/worker-v1.0.19/pandoc-3.9-source.tar.gz">Pandoc 3.9 源码</a></footer>
   <script>
     const copy = document.querySelector('#copy-hash');
     const status = document.querySelector('#copy-status');
